@@ -1,0 +1,18 @@
+{
+    "name":  "kade-standalone",
+    "version":  "3.6.1",
+    "buildUtc":  "2026-12-07T02:10:49Z",
+    "tfm":  "net10.0-windows",
+    "runtimeTfm":  "net10.0",
+    "dllFile":  "bundle/HieuInfraCadTool.bundle/Contents/Win64/KadeTools_v361.dll",
+    "dllSizeBytes":  450048,
+    "dllSha256":  "9BA2C41B0D4CE5F8CA4BA304DF8C5CFF1B8DF8A8C488DDB0EB27BC1ED516ABC8",
+    "commandCount":  27,
+    "sacTemplatesCount":  17,
+    "prebuiltEngines":  [
+                            "KadeCadTranslateEngine.dll",
+                            "RichCorridorCrossSectionEngine.dll",
+                            "RichProfileLayoutEngine.dll",
+                            "RichTcvnSectionEngine.dll"
+                        ]
+}

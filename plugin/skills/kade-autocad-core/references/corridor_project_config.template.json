@@ -1,0 +1,205 @@
+{
+  "_comment": "Mẫu cấu hình động chạy Corridor, Trắc ngang chuẩn TCVN (1:200) & Khối lượng QTO. Thay đổi các thông số theo đúng cấp đường và tên đối tượng thực tế của từng dự án (tuyệt đối không dùng số mặc định nếu dự án khác cấp đường).",
+  "project_name": "Tên Dự Án / Phương Án Tuyến (ví dụ: Đường ô tô cấp IV miền núi - TCVN 4054:2005)",
+  "pkt_file_path": "auto",
+  "reference_template_dwg_path": "auto",
+  "route_title_prefix": "auto",
+  "alignment_name": "T1",
+  "design_profile_name": "DTK1",
+  "smoothed_eg_profile_name": "EG1",
+  "eg_surface_name": "EG",
+  "sample_line_group_name": "COC1",
+  "assembly": {
+    "name": "MCN_DuongOTo_TCVN",
+    "location_x": 8100.0,
+    "location_y": -900.0,
+    "location_z": 0.0,
+    "preferred_assembly_styles": [
+      "V_Trắc ngang điển hình",
+      "H_Trắc ngang điển hình",
+      "Standard"
+    ],
+    "preferred_codeset_styles": [
+      "MCN_TT",
+      "KCAD",
+      "CB-Trình bày trắc ngang"
+    ],
+    "right_subassembly_name": "Sub_TCVN_Right",
+    "left_subassembly_name": "Sub_TCVN_Left",
+    "parameters": {
+      "B_PXC": 3.0,
+      "i_PXC": -0.02,
+      "h1_BTNC125": 0.04,
+      "h2_BTNC19": 0.06,
+      "h3_CPDD": 0.15,
+      "h4_CPTN_PXC": 0.5,
+      "B_LGC": 1.5,
+      "i_LGC": -0.02,
+      "h4_CPTN_LGC": 0.4,
+      "B_LD": 0.5,
+      "i_LD": -0.06,
+      "b_Ranh": 0.4,
+      "h_Ranh": 0.4,
+      "m_Ranh": -1.0,
+      "m_RanhNgoai": 1.0,
+      "m_Dao": 1.0,
+      "m_Dap": -0.6666666666666666
+    }
+  },
+  "corridor": {
+    "name": "CORR_T1",
+    "baseline_name": "BL_T1",
+    "preferred_corridor_styles": [
+      "V_Bình đồ",
+      "Basic",
+      "Standard"
+    ],
+    "frequency": {
+      "along_tangents": 10.0,
+      "along_curves": 5.0,
+      "along_spirals": 5.0,
+      "along_profile_curves": 5.0,
+      "along_target_curves": 5.0,
+      "at_horizontal_geometry_points": true,
+      "at_superelevation_critical_points": true,
+      "at_profile_geometry_points": true,
+      "at_profile_high_low_points": true,
+      "at_offset_target_geometry_points": true,
+      "adjacent_to_offset_target_start_end": true
+    },
+    "regions": [
+      {
+        "name": "Reg1_ToanTuyen_Hoac_TruocCau",
+        "start_station": 0.0,
+        "end_station": 999999.0,
+        "extra_stations": []
+      }
+    ],
+    "bridge_gaps": [],
+    "surfaces": {
+      "top_surface_name": "CORR_Top",
+      "top_link_code": "Top",
+      "top_boundary_name": "Bnd_Top",
+      "preferred_top_surface_styles": [
+        "Top Road",
+        "CB-Đường đồng mức 0.5m và 2.5m",
+        "Standard"
+      ],
+      "datum_surface_name": "CORR_Datum",
+      "datum_link_code": "Datum",
+      "datum_boundary_name": "Bnd_Datum",
+      "preferred_datum_surface_styles": [
+        "00-V3Tools-Không hiển thị",
+        "VSI_Không thể hiện",
+        "Standard"
+      ]
+    }
+  },
+  "sample_lines_and_qto": {
+    "swath_width_left": 20.0,
+    "swath_width_right": 20.0,
+    "auto_expand_swath_margin": 3.0,
+    "material_list_name": "Bang_KL_DaoDap_KCAD",
+    "cut_material_name": "Dao_Nen",
+    "box_cut_material_name": "Dao_Khuon",
+    "fill_material_name": "Dap_Nen",
+    "structure_shape_codes": [
+      "BTNC125",
+      "BTNC19",
+      "CPDD_D25",
+      "CPTN_PXC",
+      "BTNC125_LGC",
+      "BTNC19_LGC",
+      "CPDD_D25_LGC",
+      "CPTN_LGC",
+      "DapLeDat"
+    ],
+    "preferred_section_styles": {
+      "eg": [
+        "Cắt ngang tự nhiên VN",
+        "CB-Cắt ngang tự nhiên"
+      ],
+      "top": [
+        "Cắt ngang thiết kê VN",
+        "CB-Cắt ngang thiết kế"
+      ],
+      "datum": [
+        "Bottom",
+        "CB-Cắt ngang đáy kết cấu"
+      ]
+    },
+    "preferred_shape_styles": {
+      "Dao_Nen": [
+        "Đào nền",
+        "Cut Material"
+      ],
+      "Dao_Khuon": [
+        "_No Shading",
+        "Standard"
+      ],
+      "Dap_Nen": [
+        "CB-Đắp",
+        "CB-Đắp taluy"
+      ],
+      "DapLeDat": [
+        "12-V3Tools-Đất đắp vỉa hè",
+        "Standard"
+      ],
+      "BTNC125": [
+        "01-V3Tools- Bê tông nhựa 9.5",
+        "Standard"
+      ],
+      "BTNC19": [
+        "02-V3Tools-Bê tông nhựa 12.5",
+        "Standard"
+      ],
+      "CPDD_D25": [
+        "03-V3Tools-Cấp phối đá dăm loại 1",
+        "Standard"
+      ],
+      "CPTN_PXC": [
+        "04-V3Tools-Cấp phối đá dăm loại 2",
+        "Standard"
+      ],
+      "BTNC125_LGC": [
+        "01-V3Tools- Bê tông nhựa 9.5",
+        "Standard"
+      ],
+      "BTNC19_LGC": [
+        "02-V3Tools-Bê tông nhựa 12.5",
+        "Standard"
+      ],
+      "CPDD_D25_LGC": [
+        "03-V3Tools-Cấp phối đá dăm loại 1",
+        "Standard"
+      ],
+      "CPTN_LGC": [
+        "04-V3Tools-Cấp phối đá dăm loại 2",
+        "Standard"
+      ]
+    }
+  },
+  "section_views": {
+    "insert_x": 15200.0,
+    "insert_y": -3000.0,
+    "insert_z": 0.0,
+    "preferred_section_view_styles": [
+      "Trắc ngang VN",
+      "CB-Trắc ngang giao thông"
+    ],
+    "preferred_band_set_styles": [
+      "Bảng trắc ngang VN",
+      "CB-Bảng mẫu trắc ngang giao thông"
+    ],
+    "drawing_scale": 200,
+    "preferred_group_plot_styles": [
+      "B_Mẫu in trắc ngang",
+      "Standard"
+    ],
+    "crown_marker_style": "CO",
+    "grid_columns": 9,
+    "grid_col_spacing_m": 80.0,
+    "grid_row_spacing_m": 40.0
+  },
+  "output_qto_json_path": "auto"
+}

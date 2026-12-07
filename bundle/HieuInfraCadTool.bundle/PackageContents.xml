@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0"
+                    AutodeskProduct="AutoCAD"
+                    ProductType="Application"
+                    Name="KADE TOOLS"
+                    AppVersion="3.6.1"
+                    Description="KADE TOOLS v3.6.1 - Cấu Kiện Hạ Tầng (6 Module) + Chuẩn Hóa Tỷ Lệ 1:1, Chiều Cao/Width Text, Sửa Lỗi Font &amp; Đổi Khung Tên XREF Toàn Dự Án (1 Click)"
+                    Author="Kade CAD Tools"
+                    ProductCode="{9F4A7C21-5D18-4E6B-8C92-3E71A5B09D44}"
+                    UpgradeCode="{1B82E410-93C4-4A7D-AE15-72D90F4C8E11}">
+  <CompanyDetails Name="KADE TOOLS" />
+  <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R25.0" SeriesMax="R27.0" />
+  <Components Description="AutoCAD 2025-2027 net10.0 Plugin">
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R25.0" SeriesMax="R27.0" />
+    <ComponentEntry AppName="KADE TOOLS"
+                    Version="3.6.1"
+                    ModuleName="./Contents/Win64/KadeTools_v361.dll"
+                    AppDescription="KADE TOOLS v3.6.1 - Cấu Kiện Hạ Tầng (6 Module) + Chuẩn Hóa Tỷ Lệ 1:1, Text/Font &amp; Đổi Khung Tên XREF Toàn Dự Án"
+                    LoadOnAutoCADStartup="True"
+                    LoadOnCommandInvocation="True">
+      <Commands GroupName="KADE_TOOLS">
+        <Command Local="KADE_CAUKIEN" Global="KADE_CAUKIEN" />
+        <Command Local="CAUKIEN" Global="CAUKIEN" />
+        <Command Local="KADE_CHUANHOA" Global="KADE_CHUANHOA" />
+        <Command Local="CHUANHOA" Global="CHUANHOA" />
+        <Command Local="KADE_SCALE11" Global="KADE_SCALE11" />
+        <Command Local="KADE_TEXT" Global="KADE_TEXT" />
+        <Command Local="KADE_DOIKHUNG" Global="KADE_DOIKHUNG" />
+        <Command Local="DOIKHUNG" Global="DOIKHUNG" />
+        <Command Local="KADE_THAYKHUNG" Global="KADE_THAYKHUNG" />
+        <Command Local="KADE_BATCH_CHUANHOA" Global="KADE_BATCH_CHUANHOA" />
+        <Command Local="KADE_BATCH_SWAPTB" Global="KADE_BATCH_SWAPTB" />
+        <Command Local="VECONG" Global="VECONG" />
+        <Command Local="VECONG2" Global="VECONG2" />
+        <Command Local="HIEU_CONG" Global="HIEU_CONG" />
+        <Command Local="VEHOGA" Global="VEHOGA" />
+        <Command Local="KADE_HOGA" Global="KADE_HOGA" />
+        <Command Local="VERANH" Global="VERANH" />
+        <Command Local="KADE_RANH" Global="KADE_RANH" />
+        <Command Local="VETUONGCHAN" Global="VETUONGCHAN" />
+        <Command Local="KADE_TUONGCHAN" Global="KADE_TUONGCHAN" />
+        <Command Local="VEMUONG" Global="VEMUONG" />
+        <Command Local="KADE_MUONG" Global="KADE_MUONG" />
+        <Command Local="VECONGTRON" Global="VECONGTRON" />
+        <Command Local="KADE_CONGTRON" Global="KADE_CONGTRON" />
+        <Command Local="HIEU_BATCH_CONG" Global="HIEU_BATCH_CONG" />
+        <Command Local="HIEU_BATCH_FLEX" Global="HIEU_BATCH_FLEX" />
+        <Command Local="HIEU_BATCH_INFRA" Global="HIEU_BATCH_INFRA" />
+      </Commands>
+    </ComponentEntry>
+  </Components>
+</ApplicationPackage>

@@ -1,0 +1,9 @@
+{
+  "name": "kade-autocad",
+  "displayName": "KADE — Autonomous AutoCAD & Civil 3D CAD Engineer",
+  "version": "3.6.1",
+  "description": "Standalone AutoCAD & Civil 3D engineering suite: KADE TOOLS v3.6.1 (27 commands, DLL-only), kade-autocad-core skill, and sac-subassembly MCP (27 tools + Tier 1/2/3 .pkt validator).",
+  "author": "Kade CAD Tools",
+  "rules": ["rules/kade-persona.md"],
+  "skills": ["skills/kade-autocad-core"]
+}
